@@ -10,7 +10,9 @@
 
 * Correlation
   - co-variance - how two variables vary in tandem from their means
-  
+  - Simpson's Paradox - Correlations can be misleading when cofounding variables are ignored
 
+* Correlation and causation
+  - correlation is not causation. x & y. both are correlated to each other. x can cause y & y can cause x. But, they can not be causing each other as well
   
 
