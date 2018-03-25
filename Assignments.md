@@ -31,3 +31,7 @@
 
 #### 11. Dataset https://www.kaggle.com/mloey1/ahcd1
    - Find number of characters
+
+#### 12. Dog breed identification
+   - Find breed of dog
+    https://www.kaggle.com/c/dog-breed-identification
